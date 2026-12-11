@@ -25,6 +25,14 @@ tested, modified W12; it is not a guaranteed substitute for a purpose-built
 
 ## Hardware modification for best reception
 
+Unfortunately, the Meshnology W12 appears to have been discontinued before this
+project went public. There's a new board, the **Meshnology W16**, with a different
+form factor and no screen. It should work without the hardware modification
+described below, and this project should be straightforward to port to it.
+The firmware would still need to be adapted and tested on the W16.
+[W16 manufacturer wiki](https://wiki.meshnology.com/W16/W16_LR2021_RF_Transceiver_Module/) ·
+[Amazon](https://www.amazon.com/dp/B0HNVGK87Q)
+
 **For the better sensitivity and longer range demonstrated by this build, use
 the LF/sub-GHz input after bypassing its U12 SAW filter.** The stock
 902–928 MHz filter attenuates the 1090 MHz aircraft signals. This is a physical
@@ -97,6 +105,7 @@ the complete details.
 | Item | Requirement |
 | --- | --- |
 | **Meshnology W12** | ESP32-S3R8 + LR2021, 16 MB flash, 0.96-inch OLED. Other ESP32 LoRa boards are not interchangeable. [Amazon: W12 ESP32 LoRa Development Board, LR2021 Chip Upgraded ESP32-S3](https://www.amazon.com/dp/B0H74Y877D) · [Manufacturer product page](https://meshnology.com/fr/products/meshnology-w12-lr2021-ultra-long-range-lora-meshtastic-device-kit). |
+| **Meshnology W16 (alternative board)** | ESP32-S3 + LR2021 in a different form factor, with no screen. Expected to work without the W12 filter modification after firmware porting and testing. [Manufacturer wiki](https://wiki.meshnology.com/W16/W16_LR2021_RF_Transceiver_Module/) · [Amazon](https://www.amazon.com/dp/B0HNVGK87Q). |
 | **1090 MHz antenna** | 50 Ω ADS-B antenna. The kit's 868/915 MHz antenna is not the intended antenna for this application. |
 | **RF pigtail/adapters** | Board-compatible IPEX/u.FL-style connector to your antenna connector; verify connector type and SMA gender against your board and antenna. |
 | **USB-C data cable and 5 V supply** | Required for flashing and operation. A charge-only cable cannot flash firmware. |
