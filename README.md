@@ -25,6 +25,8 @@ tested, modified W12; it is not a guaranteed substitute for a purpose-built
 
 ## Hardware modification for best reception
 
+UPDATE:
+
 Unfortunately, the Meshnology W12 appears to have been discontinued before this
 project went public. There's a new board, the **Meshnology W16**, with a different
 form factor and no screen. It should work without the hardware modification
@@ -32,6 +34,8 @@ described below, and this project should be straightforward to port to it.
 The firmware would still need to be adapted and tested on the W16.
 [W16 manufacturer wiki](https://wiki.meshnology.com/W16/W16_LR2021_RF_Transceiver_Module/) ·
 [Amazon](https://www.amazon.com/dp/B0HNVGK87Q)
+
+Old board instructions:
 
 **For the better sensitivity and longer range demonstrated by this build, use
 the LF/sub-GHz input after bypassing its U12 SAW filter.** The stock
